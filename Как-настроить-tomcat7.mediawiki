@@ -1,6 +1,10 @@
 = замена порта 8080 на порт 80 =
 *apt-get install authbind Устанавливаем authbind
-*В файле настроки /etc/default/tomcat7 устанавливаем атрибут AUTHBIND=yes 
-*Создаем файл touch /etc/authbind/byport/80
-*Назначаем права chmod 500 /etc/authbind/byport/80
-*Назначаем группу chown tomcat7 /etc/authbind/byport/80
+*В файле настроки 
+<blockquote>/etc/default/tomcat7 устанавливаем атрибут AUTHBIND=yes </blockquote>
+*Создаем файл touch 
+<blockquote>/etc/authbind/byport/80</blockquote>
+*Назначаем права 
+<blockquote>chmod 500 /etc/authbind/byport/80</blockquote>
+*Назначаем группу 
+<blockquote>chown tomcat7 /etc/authbind/byport/80</blockquote>
